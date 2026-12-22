@@ -8,6 +8,9 @@
 
 - **Red de agentes para el cierre mensual:** agentes con Claude Code, coordinados desde Obsidian, que concilian estados de cuenta contra facturas, preparan el cierre y redactan los correos a clientes. Un agente auditor revisa las respuestas y la lógica de los demás antes de que yo valide las excepciones. *(Código privado: maneja información de clientes.)*
 - **Presupuesto y estados financieros al momento:** reportes en HTML para la dirección que cruzan gastos, facturas y estados de cuenta, y muestran el real contra presupuesto por área sin esperar al cierre. *(Uso interno.)*
+- **[Proyecto final de análisis de datos](https://github.com/carlostapia9711/proyecto-final-analisis-datos):** prueba A/B de un sistema de recomendaciones, consultas SQL y detección de operadores ineficaces en telecomunicaciones.
+- **[Embudo de eventos y experimento A/A/B](https://github.com/carlostapia9711/embudo-experimento-aab):** embudo de conversión de una app y pruebas de proporciones entre grupos.
+- **[Análisis de ventas de videojuegos](https://github.com/carlostapia9711/analisis-ventas-videojuegos):** tendencias por plataforma y región, y pruebas de hipótesis.
 - **[Dashboard de anuncios de autos](https://github.com/carlostapia9711/Proyecto-sprint-7):** análisis exploratorio en Python y una app en Streamlit con Plotly, del bootcamp de análisis de datos de TripleTen.
 
 ## Herramientas
