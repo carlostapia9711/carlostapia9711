@@ -19,4 +19,4 @@ Excel y Google Sheets avanzado · SAP · SQL · Python (pandas) · Power BI · T
 
 ## Contacto
 
-[Página de CV](https://carlostapia9711.github.io) · [LinkedIn](https://www.linkedin.com/in/carlos-tapia-lopez-448862258)
+[Página de CV](https://carlostapia9711.github.io) · [LinkedIn](https://www.linkedin.com/in/carlos-tapia-l%C3%B3pez-448862258/)
